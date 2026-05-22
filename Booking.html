@@ -12,22 +12,22 @@
       <h4>Personal Information</h4>
       <label for="name">Full Name</label>
       <br />
-      <input type="name" id="name" />
+      <input type="name" id="name" placeholder="John Doe" />
       <br />
       <br />
       <label for="email">Email</label>
       <br />
-      <input type="email" id="email" />
+      <input type="email" id="email" placeholder="you@example.com" />
       <br />
       <br />
-      <label for="phone">phone</label>
+      <label for="phone">Phone</label>
       <br />
-      <input type="number" id="phone" />
+      <input type="number" id="phone" placeholder="+1-234-567-8900" />
       <br />
       <br />
       <label for="sit">Website / Travel Blog</label>
       <br />
-      <input type="url" id="sit" />
+      <input type="url" id="sit" placeholder="https://www.yourblog.com" />
       <br />
       <br />
       <hr />
@@ -63,7 +63,11 @@
       <br />
       <label for="room">Room Type</label>
       <br />
-      <input type="" id="room" />
+      <select name="room" id="room">
+        <option value="single">Single Room</option>
+        <option value="double">Double Room</option>
+        <option value="vip">VLP Room</option>
+      </select>
       <br />
       <br />
       <label for="rang">Budget Range (per night)</label>
@@ -80,13 +84,60 @@
     <form action="">
       <label>Bed Type</label>
       <br />
-      <input type="radio" name="King" />king
-      <input type="radio" name="Queen" />Queen
-      <input type="radio" name="Twin" />Twin
-
+      <br />
+      <input type="radio" name="bed" id="king" />
+      <label for="king">King</label>
+      <input type="radio" name="bed" id="queen" />
+      <label for="queen">Queen</label>
+      <input type="radio" name="bed" id="twin" />
+      <label for="twin">Twin</label>
       <br />
       <br />
+      <label>Amenities</label>
+      <br />
+      <input type="checkbox" id="wifi" />
+      <label for="wifi">Free Wi-Fi</label>
+      <br />
+      <input type="checkbox" id="breakfast" />
+      <label for="breakfast">Breakfast Included</label>
+      <br />
+      <input type="checkbox" id="parking" />
+      <label for="parking">Parking</label>
+      <br />
+      <input type="checkbox" id="pool" />
+      <label for="pool">Pool Access</label>
+      <br />
+      <br />
+      <label for="color">Preferred Room Theme Color</label>
+      <br />
+      <input type="color" id="color" />
+      <br />
+      <br />
+      <label for="search">Search Description</label>
+      <br />
+      <input type="text" id="search" placeholder="Search city..." />
     </form>
+    <hr />
+    <form>
+      <h4>Additional Information</h4>
+      <label for="file">Upload ID Document(s)</label>
+      <input type="file" id="file" />
+      <br />
+      <br />
+      <lable for="referral">Referral Code (Read Only) </lable>
+      <br />
+      <input type="text" id="referral" readonly value="HOTEL2026" />
+      <br />
+      <br />
+      <label for="notes">Special Requests</label>
+      <br />
+      <textarea id="notes" rows="4" cols="50"></textarea>
+    </form>
+    <hr />
+    <button>Book Now</button>
+    <button>Reset Now</button>
+    <br />
+    <br />
     <a href="index.html">Home Page</a>
   </body>
 </html>
